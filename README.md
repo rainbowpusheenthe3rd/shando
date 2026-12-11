@@ -64,6 +64,7 @@ than you were.
 | `/emerald dream` | a guided meditation (choose which in the options) |
 | `/shando help` | the in-game guide |
 | `/shando options` | the settings: herbs, skinning, beds and more |
+| `/shando stats` | which lines she has said and how often, against all she has: lifetime, last 7 days, last 3 logins or this login; filter by kind, click a kind for its lines |
 
 The minimap button sits at half opacity: left-click for the guide, right-click to rest her, drag to move it.
 

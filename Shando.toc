@@ -10,6 +10,7 @@ Mine.lua
 HerbLines.lua
 Ambience.lua
 Shando.lua
+Stats.lua
 Herbs.lua
 Readme.lua
 Minimap.lua

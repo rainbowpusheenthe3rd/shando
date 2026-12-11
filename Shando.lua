@@ -1062,6 +1062,7 @@ SlashCmdList.SHANDO = function(msg)
     msg = (msg or ""):lower()
     if msg == "help" then ns.ShowReadme() return end
     if msg == "options" then ns.ShowOptions() return end
+    if msg == "stats" then ns.ShowStats() return end
     if msg == "moonwell" then  -- mark the moonwell you're standing in, so she knows it
         local x, y = Spot()
         if not x then print("|cffb8c8ffShan'do|r: I can't tell where we are just here.") return end

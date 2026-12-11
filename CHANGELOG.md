@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- `/shando stats`: a panel of the lines she has said against all she has, per kind, over her lifetime, the last 7 days, the last 3 logins or this login. Type to filter; click a kind to see each of its lines and how often it played.
+
 ## 1.4.1 (28 Nov 2026)
 
 ### Bug fixes
