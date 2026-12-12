@@ -309,7 +309,10 @@ lua.execute("ShandoHeard, ShandoHeardLog, ShandoRepeat = {}, {}, nil")
 picks = lua.eval("""function(ns)
   local list, out = {}, {}
   for i = 1, 9 do list[i] = { "inn" .. i, "" } end
-  for _ = 1, 15 do local l = ns.PickLeast(list, "inn") ns.Heard(l[1]) out[#out + 1] = l[1] end
+  for i = 1, 15 do
+    if i > 1 and i % 5 == 1 then ns.NewSession() end  -- five visits a login, three logins
+    local l = ns.PickLeast(list, "inn") ns.Heard(l[1]) out[#out + 1] = l[1]
+  end
   list[10] = { "inn10", "" }
   out[#out + 1] = ns.PickLeast(list, "inn")[1]
   return table.concat(out, ",")
@@ -321,12 +324,13 @@ assert all(a != b for a, b in zip(picks[:15], picks[1:15])), "never twice in a r
 assert picks[15] == "inn10", picks[15]
 assert lua.eval("function(ns) return ns.PickLeast({}, 'none') end")(ns) is None
 
+
 # backoff by repeat round, within the window: the nine inn lines above, after 15 visits, are in round 1 (every line
 # heard once, six twice), so their gap is 1.6x; first time through it's 1x; after three full rounds, 1.6^3
 inn = lua.eval("function() local l = {} for i = 1, 9 do l[i] = { 'inn' .. i, '' } end return l end")()
 assert lua.eval("function(ns, l) return ns.Round(l), ns.Backoff(l) end")(ns, inn) == (1, 1.6)
 assert lua.eval("function(ns) return ns.Backoff({ { 'never', '' } }), ns.Backoff({}) end")(ns) == (1, 1)
-lua.execute("for i = 1, 9 do ns_r = ShandoRepeat.s[ShandoSession] ns_r['inn' .. i] = 3 end")
+lua.execute("ShandoRepeat = { s = { [ShandoSession] = {} } } for i = 1, 9 do ShandoRepeat.s[ShandoSession]['inn' .. i] = 3 end")
 assert abs(lua.eval("function(ns, l) return ns.Backoff(l) end")(ns, inn) - 1.6 ** 3) < 1e-9
 
 # the repeat counter is a rolling window of three sessions: one hearing per login counts 1, 2, 3, then stays at 3
@@ -421,3 +425,15 @@ quiet, counted, said, skins = skin(ns)
 assert quiet and counted == 0, (quiet, counted)
 assert r"sounds\herbs\skin" in said and skins == 1, (said, skins)
 print("skinning checks pass")
+
+# never a line twice in one login (12 Dec 2026): three lines, three picks, then nothing until the next login
+used = lua.eval("""function(ns)
+  ns.NewSession()
+  local list, out = { {'tri1',''}, {'tri2',''}, {'tri3',''} }, {}
+  for _ = 1, 3 do local l = ns.PickLeast(list, 'tri') ns.Heard(l[1]) out[#out + 1] = l[1] end
+  local fourth = ns.PickLeast(list, 'tri')
+  ns.NewSession()
+  return #out, fourth, ns.PickLeast(list, 'tri') ~= nil
+end""")(ns)
+assert tuple(used) == (3, None, True), tuple(used)
+print("once-a-login checks pass")

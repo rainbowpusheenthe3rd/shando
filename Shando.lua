@@ -140,16 +140,20 @@ local function Lifetime(k)
     return h and h[1] or 0
 end
 local lastOf = {}
+-- 12 Dec 2026: and never a line already said this login (Luke: cycling 50 breath lines over five sessions is fine,
+-- the same Bruiseweed line three times in one session isn't). With every line of a list said this login, nothing:
+-- she stays quiet, or the caller falls back to something else.
 function ns.PickLeast(list, id)
-    local best, fewest = {}, math.huge
+    local best, fewest, now = {}, math.huge, ns.Repeats()
     for _, l in ipairs(list or {}) do
-        local n = Lifetime(l[1])
+        local n = not now[l[1]] and Lifetime(l[1])
+        if not n then n = math.huge end
         if n < fewest then best, fewest = { l }, n elseif n == fewest then best[#best + 1] = l end
     end
     if #best > 1 then  -- not the one just said, when there's a choice
         for i, l in ipairs(best) do if l[1] == lastOf[id] then table.remove(best, i) break end end
     end
-    if #best == 0 then return end
+    if #best == 0 or fewest == math.huge then return end
     local l = best[math.random(#best)]
     lastOf[id] = l[1]
     return l

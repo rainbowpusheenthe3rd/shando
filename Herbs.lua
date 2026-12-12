@@ -118,8 +118,8 @@ end
 
 -- Say the list's least-heard line in your lifetime (ns.PickLeast in Shando.lua: ties at random, unheard lines first,
 -- every line once before any twice). False for an empty list.
-local function SayOne(list)
-    local c = ns.PickLeast(list, list)
+local function SayOne(list, rest)
+    local c = ns.PickLeast(rest and ns.Rested(list, time(), rest) or list, list)
     if not c then return false end
     Say(c[1], c[2])
     return true
@@ -129,21 +129,41 @@ end
 -- which most early herbs are in, only two, so they came back 9 times in 7 days; the backoff forgets after a few
 -- sessions). Rested() keeps the lines of a pool that have rested, from ShandoHeard's last-said time.
 local BOTANY_REST = 3 * 24 * 3600
-function ns.Rested(pool, now)
+-- 12 Dec 2026: a herb's own lines rest too (HERB_LINE_REST), so a herb picked every evening runs out of fresh lines
+-- and she climbs its lineage instead (SayBotany), rather than cycling its eight lines every few days.
+local HERB_LINE_REST = 3 * 24 * 3600
+function ns.Rested(pool, now, rest)
     local out = {}
     for _, l in ipairs(pool) do
         local h = ShandoHeard and ShandoHeard[l[1]]
-        if not h or now - h[3] >= BOTANY_REST then out[#out + 1] = l end
+        if not h or now - h[3] >= (rest or BOTANY_REST) then out[#out + 1] = l end
     end
     return out
 end
 
+-- 12 Dec 2026 (Luke: "when we run out of lines specific to that herb, we back up into lines around the taxonomical
+-- hierarchy"): the open, rested botany lines one taxon at a time, the herb's own taxon first, then its parent, up to
+-- the root. The first taxon with a line left speaks.
+function ns.BotanyTiers(herb, now)
+    local tiers = {}
+    for i, t in ipairs(ns.Lineage(herb)) do
+        if (ShandoBotany[t] or 0) >= UNLOCK[math.min(i, #UNLOCK)] then
+            local pool = ns.Rested(ns.LINES["botany:" .. t] or {}, now)
+            if #pool > 0 then tiers[#tiers + 1] = pool end
+        end
+    end
+    return tiers
+end
+
 -- Say a botany line for the herb's group, if it's time and one is open to you and has rested. Its sound is with
 -- Shan'do's own lines (sounds\<key>.mp3), not the herbs'. True if said.
-local function SayBotany(herb)
-    local pool = ns.Rested(ns.BotanyPool(herb), time())
-    if GetTime() - lastBotany <= BOTANY_EVERY * ns.Backoff(pool) then return false end
-    local l = ns.PickLeast(pool, "botany")
+local function SayBotany(herb, outOfLines)
+    if not outOfLines and GetTime() - lastBotany <= BOTANY_EVERY * ns.Backoff(ns.BotanyPool(herb)) then return false end
+    local l
+    for _, pool in ipairs(ns.BotanyTiers(herb, time())) do
+        l = ns.PickLeast(pool, "botany")
+        if l then break end
+    end
     if not l then return false end
     AlbaLast = GetTime()
     Mark(l[1])
@@ -259,8 +279,12 @@ f:SetScript("OnEvent", function(_, event, unit, target, _, spellID)
         herb = spoken
         -- the herb itself rests too (HERB_REST, doubling), so one herb's lines don't come one after another
         local gate = "herb:" .. herb
-        if HerbReady(gate) and SayOne(ns.HERBS[herb]) then
+        local ready = HerbReady(gate)
+        if ready and SayOne(ns.HERBS[herb], HERB_LINE_REST) then
             Mark(gate)
+        elseif ready and SayBotany(herb, true) then  -- the herb's own lines are all resting: up its lineage
+            Mark(gate)
+            lastBotany = GetTime()
         elseif SayBotany(herb) then
             lastBotany = GetTime()
         elseif GetTime() - lastCalm > CALM * ns.Backoff(ns.HERB_CALM) and math.random() < 0.3 and SayOne(ns.HERB_CALM) then
