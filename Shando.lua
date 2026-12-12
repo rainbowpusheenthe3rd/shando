@@ -45,7 +45,13 @@ function ns.CastOnOther(target)
     local me = UnitName("player")
     local short = target and target ~= "" and (Ambiguate and Ambiguate(target, "short") or target:match("^[^-]+"))
     local hostile = short and UnitExists("target") and SameName(short, UnitName("target")) and UnitCanAttack("player", "target")
-    local other = short and not SameName(short, me) and not hostile or false
+    -- 12 Dec 2026: a buff on an NPC (a guard, a quest giver) had counted. If the name is the target's or the mouseover's
+    -- and that unit isn't a player, it isn't a kindness.
+    local npc = false
+    for _, u in ipairs({ "target", "mouseover" }) do
+        if short and UnitExists(u) and SameName(short, UnitName(u)) and not UnitIsPlayer(u) then npc = true end
+    end
+    local other = short and not SameName(short, me) and not hostile and not npc or false
     ShandoKindLog = ShandoKindLog or {}
     local log = ShandoKindLog
     log[#log + 1] = ("%d %s -> %s"):format(time(), tostring(target), other and "other" or "self")

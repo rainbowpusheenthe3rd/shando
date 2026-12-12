@@ -3,6 +3,7 @@
 ## Unreleased
 
 - `/shando stats`: a panel of the lines she has said against all she has, per kind, over her lifetime, the last 7 days, the last 3 logins or this login. Type to filter; click a kind to see each of its lines and how often it played.
+- A heal or buff on an NPC is no longer counted as a kindness: only other players are.
 
 ## 1.4.1 (28 Nov 2026)
 

@@ -283,6 +283,7 @@ lua.execute("""
   function UnitName(u) if u == "player" then return "Chalice" end return tgt end
   function UnitExists(u) return u == "target" and tgt ~= nil end
   function UnitCanAttack() return enemy end
+  function UnitIsPlayer() return not npc end
   function Ambiguate(n) return (n:gsub("%-.*", "")) end
   ShandoKindLog = nil
 """)
@@ -296,7 +297,10 @@ assert other(ns, "Chalice Moonwater", None, False) is False               # your
 assert other(ns, "Chalice Moonwater", "Chalice", False) is False          # yourself, targeted
 assert other(ns, "Chalicea Brook", "Chalicea", False) is True             # a friend whose name only starts like yours
 assert other(ns, "Rowan Ashgrove", "Rowan", False) is True               # a friend, by full name
-assert lua.eval("#ShandoKindLog") == 10 and lua.eval("ShandoKindLog[1]").endswith("Thrall -> other")
+lua.execute("npc = true")
+assert other(ns, "Stormwind Guard", "Stormwind Guard", False) is False   # an NPC buffed: not a kindness
+lua.execute("npc = false")
+assert lua.eval("#ShandoKindLog") == 11 and lua.eval("ShandoKindLog[1]").endswith("Thrall -> other")
 
 # which line (ns.PickLeast): nine inn lines, five visits a session for three sessions. Every line once before any
 # twice, so after 15 visits all nine are heard and exactly six twice; never the same line twice in a row; and
