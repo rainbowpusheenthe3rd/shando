@@ -26,8 +26,14 @@ references; never steer the listener's breath or heartbeat), plus these for the 
   carrying a cultural value, not an instruction). Used: Throm-ka (a greeting), Aka'magosh (a blessing on you and
   yours), Lok'tar (victory), Lok'osh (song of the heart), Mak'gora (duel of honour), Ur'gora (not-honour).
 - **Not Tolkien's orcs.** Their speech was built for contempt and has no register for care. Not peon grammar either.
-  Plain, short sentences, a blunt hinge, dry humour; the elder points away from itself ("Look to the spirits, not
-  to me").
+  Plain, short sentences, a blunt hinge; the elder points away from itself ("Look to the spirits, not to me").
+- **No quip endings** (Luke's review, 12 Dec 2026: "they just don't... feel right"). About 9 of his 17 rejected
+  lines ended on a wry joke ("Don't argue with them about the view", "Blow on it a little"). End on something
+  plain and true, or on a piece of orc history.
+- **Concrete, never vague.** Each line says one thing you could point at: a place, a memory, a thing in front of
+  you. Rejected as "just too vague": "The ancestors are closest at night, they say. I wouldn't know. I'm always
+  about this close."
+- **He doesn't talk about "the ancestors".** He is one; 3 of the 6 lines that did were rejected.
 - **Classic-safe.** Remembering Draenor (Nagrand, "land of winds"; Oshu'gun, "mountain of spirits"; the Throne of the
   Elements) suits an ancestor. Nothing from the Burning Crusade on: no Garadar, Mag'har or Garrosh.
 - **The curse and the camps are shared grief,** carried as "we", never pinned on the player.
