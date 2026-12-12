@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- The Ancestor: an orc hears an orc ancestor spirit instead of Shan'do, in an earthier colour. A first set of 92 lines across 13 moments (greeting, new lands, Orgrimmar, twelve places from the Valley of Trials to Durnholde, stillness, water, night, inns, company, kindness, falls and levels), shown as subtitles until they are voiced.
+
 - `/shando stats`: a panel of the lines she has said against all she has, per kind, over her lifetime, the last 7 days, the last 3 logins or this login. Type to filter; click a kind to see each of its lines and how often it played.
 - A heal or buff on an NPC is no longer counted as a kindness: only other players are.
 - No line is said twice in one login. When every line of a kind has been said this login, she stays quiet until the next.

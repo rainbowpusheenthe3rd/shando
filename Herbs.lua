@@ -275,6 +275,8 @@ f:SetScript("OnEvent", function(_, event, unit, target, _, spellID)
     if skin then SkinSession = (SkinSession or 0) + 1 end
     if ShandoOff or InCombatLockdown() or GetTime() - (AlbaLast or -(ShandoGap or GAP)) < (ShandoGap or GAP) then return end
     local spoken = rare or herb
+    -- the Ancestor has no herb or skinning lines yet (docs/ORC_ANCESTOR.md, step 6): the herbs keep their notebook
+    if ns.GUIDE == "orc" then return end
     if spoken and not ShandoNoHerbs then
         herb = spoken
         -- the herb itself rests too (HERB_REST, doubling), so one herb's lines don't come one after another

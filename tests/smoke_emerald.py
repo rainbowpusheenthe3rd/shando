@@ -103,7 +103,7 @@ function tick() for _, f in ipairs(frames) do if f.scripts.OnUpdate then f.scrip
 """)
 ns = lua.eval("{}")
 load = lua.eval("function(code, name, ns) return assert(loadstring(code, '@' .. name))('Shando', ns) end")
-for name in ("Lines.lua", "Mine.lua", "HerbLines.lua", "Ambience.lua", "Shando.lua", "Herbs.lua"):   # the UI panels aren't needed here
+for name in ("Lines.lua", "LinesOrc.lua", "Mine.lua", "HerbLines.lua", "Ambience.lua", "Shando.lua", "Herbs.lua"):   # the UI panels aren't needed here
     load((ROOT / name).read_text(encoding="utf-8"), name, ns)
 
 G = lua.globals()
@@ -437,3 +437,12 @@ used = lua.eval("""function(ns)
 end""")(ns)
 assert tuple(used) == (3, None, True), tuple(used)
 print("once-a-login checks pass")
+
+# the guide by race (12 Dec 2026): an orc hears the Ancestor, anyone else Shan'do
+lua.execute('function UnitRace() return "Orc", "Orc" end')
+guide = lua.eval("function(ns) ns.ChooseGuide(true) return ns.GUIDE, ns.LINES.login[1][1], ns.LINES.meld == nil end")(ns)
+assert tuple(guide) == ("orc", "orc_login1", True), tuple(guide)
+lua.execute('function UnitRace() return "Night Elf", "NightElf" end')
+guide = lua.eval("function(ns) ns.ChooseGuide(true) return ns.GUIDE, ns.LINES.login[1][1] end")(ns)
+assert tuple(guide) == ("elf", "login1"), tuple(guide)
+print("guide checks pass")

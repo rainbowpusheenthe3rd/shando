@@ -6,6 +6,7 @@
 ## SavedVariables: ShandoWells, ShandoHerbPicks, ShandoHerbUnknown
 ## SavedVariablesPerCharacter: ShandoOff, ShandoSaid, ShandoOnce, ShandoPace, ShandoMusic, ShandoLast, ShandoMap, ShandoGap, ShandoEdge, ShandoNoBeds, ShandoNoHerbs, ShandoNoSkins, ShandoHerbPace, ShandoHerbSaid, ShandoMyVoice, ShandoHush, ShandoEmerald, ShandoDream, ShandoDreamHeard, ShandoDreamLast, ShandoHeard, ShandoHeardLog, ShandoKindLog, ShandoBotany, ShandoSession, ShandoRepeat
 Lines.lua
+LinesOrc.lua
 Mine.lua
 HerbLines.lua
 Ambience.lua

@@ -158,7 +158,23 @@ function ns.PickLeast(list, id)
     lastOf[id] = l[1]
     return l
 end
-local function Pick(kind) return ns.PickLeast(ns.LINES[kind], kind) end
+-- 12 Dec 2026: the guide, by race. An orc hears the Ancestor (LinesOrc.lua, docs/ORC_ANCESTOR.md), in an earthier
+-- colour; anyone else hears Shan'do. Decided the first time a line is wanted, once the game knows the race.
+ns.GUIDE, ns.COLOUR = "elf", "|cffb8c8ff"
+local guided
+function ns.ChooseGuide(again)  -- again: choose afresh (the tests)
+    if guided and not again then return end
+    local race = UnitRace and select(2, UnitRace("player"))
+    if not race then return end
+    guided = true
+    ns.LINES_ELF = ns.LINES_ELF or ns.LINES
+    if race == "Orc" and ns.LINES_ORC then
+        ns.LINES, ns.GUIDE, ns.COLOUR = ns.LINES_ORC, "orc", "|cffe6b06e"
+    else
+        ns.LINES, ns.GUIDE, ns.COLOUR = ns.LINES_ELF, "elf", "|cffb8c8ff"
+    end
+end
+local function Pick(kind) ns.ChooseGuide() return ns.PickLeast(ns.LINES[kind], kind) end
 
 -- Backoff by repeat round (13 Nov 2026): a list's round is the fewest times any of its lines has been heard in
 -- this window (the repeat counter). The first time through, a kind's gap is as set; once every line of that kind has
@@ -215,7 +231,7 @@ local function Say(kind, opts)
     ns.Heard(l[1])
     local function Voice()
         PlaySoundFile(ns.VoicePath(l[1], DIR .. "sounds\\" .. l[1] .. ".mp3"), "Dialog")
-        DEFAULT_CHAT_FRAME:AddMessage("|cffb8c8ff" .. l[2] .. "|r")
+        DEFAULT_CHAT_FRAME:AddMessage(ns.COLOUR .. l[2] .. "|r")
     end
     if opts and opts.sfx then
         Sfx(opts.sfx)
@@ -299,8 +315,9 @@ end
 local function NewArea()
     local z = GetZoneText() or ""
     if GetTime() - started < 20 then zones[z] = true return end  -- logging in fires this too: the greeting comes first
+    ns.ChooseGuide()
     if TryPlace() then
-    elseif z == "Darnassus" then C_Timer.After(5, function() Say("home") end)
+    elseif z == (ns.GUIDE == "orc" and "Orgrimmar" or "Darnassus") then C_Timer.After(5, function() Say("home") end)
     elseif z == "Felwood" then C_Timer.After(5, function() Say("wounded") end)
     elseif not zones[z] then C_Timer.After(4, function() Say("zone") end)
     end
