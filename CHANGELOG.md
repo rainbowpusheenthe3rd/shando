@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- A heal or buff on an NPC is no longer counted as a kindness: only other players are.
+
 ## 1.4.1 (28 Nov 2026)
 
 ### Bug fixes
