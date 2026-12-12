@@ -1,0 +1,23 @@
+key	kind	text	verdict	note
+orc_login2	login	You're back. The wind kept moving while you were gone. It always does.	no	
+orc_login3	login	Throm-ka. The fire's been banked, not out. Blow on it a little.	no	
+orc_login4	login	Another day in the red land. The land doesn't care how it started. Neither do I.	no	
+orc_zone2	zone	Smell the air. A new land tells you its name before any map does.	no	
+orc_zone7	zone	A new land. Walk it the way you'd enter another clan's hall. Eyes open, weapon down.	no	
+orc_place01	place:Valley of Trials	The Valley of Trials. Every young orc here starts small. The quilboar are bigger than they look.	no	
+orc_place02	place:Razor Hill	Razor Hill. A wall of sharpened logs and a lot of stubbornness. That's how most towns start.	maybe	
+orc_place09	place:The Crossroads	The Crossroads. Every road in the Barrens passes here eventually. So does every rumour.	maybe	
+orc_place12	place:Drygulch Ravine	Drygulch Ravine. Harpies nest where the wind is sharpest. Don't argue with them about the view.	no	
+orc_breath1	breath	Still for a moment. The red rock is good at that. Learned it over a long time.	no	
+orc_breath3	breath	Somewhere a hawk is riding the heat off the rock. Not flapping once.	no	
+orc_breath9	breath	A good place to stand. The ground holds still under you, whatever else moves.	maybe	
+orc_water5	water	Clear water. The spirits of it are quiet and very old. They like a visitor who doesn't splash.	no	
+orc_night2	night	Two moons tonight. On Draenor we had other skies. These ones are learning us.	no	
+orc_night7	night	The ancestors are closest at night, they say. I wouldn't know. I'm always about this close.	no	
+orc_night8	night	The dark is only the land resting. It will all be there in the morning, red as ever.	maybe	
+orc_rest1	rest	An inn. A hearth, a bed, and somebody else's cooking. The ancestors had worse.	no	
+orc_kin5	kin	Together. The road is the same length, but it talks back now.	no	
+orc_death1	death	You fell. Get up when you're ready. The ground was here first; it won't hold it against you.	no	
+orc_death7	death	Not every mak'gora is won. The ones that are lost still teach.	maybe	
+orc_level3	level	A little further along. The ancestors were never in a hurry about this either.	no	
+orc_level7	level	Another step. On Draenor we marked these with a song. Lok'osh. A song of the heart, if you have one handy.	no	
