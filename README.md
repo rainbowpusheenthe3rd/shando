@@ -89,9 +89,25 @@ He doesn't do herbs or meditations yet: for an orc the herbs stay quiet, and the
 
 Type `/emerald dream` and pick *The clearing*, *The moonwell*, *The acorn* or *The ember*. The game's music and ambience fade out, and she talks you through it slowly, with each line also shown as a soft caption in case your eyes are open. At the end, frogs start up at the water's edge and the game's own sound slowly comes back. Moving or entering combat ends it at once.
 
+This is how *The moonwell* begins. A bell rings, then she says:
+
+> *Ishnu-alah, thero'shan. Today, let's sit by a moonwell together. Nothing to do well here. And whenever you move, we'll simply come back.*
+>
+> *Let your eyes close, or rest softly on one still thing. Let your hands be heavy. Let your weight sink down.*
+>
+> *Notice three things you can feel. Where you're sitting. Your feet. The air on your skin. Nothing to change. Just notice.*
+>
+> *A moonwell is still water in a ring of old stone. The kaldorei say it holds Elune's light. Picture its surface, quiet and silver.*
+>
+> *Breathe in gently, as if smelling a flower by the water. Then let the breath out slowly, as if cooling a cup of tea.*
+>
+> **[▶ Hear the first two minutes, as they play in game](https://rainbowpusheenthe3rd.github.io/shando/audio/moonwell_opening.mp3)**
+
+<p align="center"><img src="docs/emerald/moonwell_breath.jpg" alt="The fifth line of The moonwell as its caption in game: breathe in gently, as if smelling a flower by the water, then let the breath out slowly, as if cooling a cup of tea" width="720"></p>
+<p align="center"><i>The same line as a caption in game, for when your eyes are open.</i></p>
+
 Small moments appear on the line they belong to and fade within seconds: in *The ember* a maple leaf lets go as she says that one does, a poppy petal drifts down, and sparks or silver motes rise.
 
-<p align="center"><img src="docs/emerald/moonwell_breath.jpg" alt="A meditation caption on a grassy slope: breathe in gently, as if smelling a flower by the water" width="640"></p>
 <p align="center"><img src="docs/dream_wreaths.png" alt="With Homeland, the minimap wears each meditation's own wreath: The acorn and The ember" width="720"></p>
 
 With [Homeland](https://github.com/rainbowpusheenthe3rd/homeland) installed, *The acorn* and *The ember* put their own wreath round your minimap until the frogs fade.
