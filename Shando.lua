@@ -1126,6 +1126,7 @@ SlashCmdList.SHANDO = function(msg)
         ns.Drift(kind, rise and 5 or 3, rise and 6 or 8)
         return
     end
+    if msg:match("^pilgrimage") then ns.PilgrimCommand(msg:match("^pilgrimage%s*(.*)$")) return end
     if msg == "moonwell" then  -- mark the moonwell you're standing in, so she knows it
         local x, y = Spot()
         if not x then print("|cffb8c8ffShan'do|r: I can't tell where we are just here.") return end

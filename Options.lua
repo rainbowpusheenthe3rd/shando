@@ -132,13 +132,31 @@ local function Build()
     begin:SetPoint("LEFT", pick, "RIGHT", 8, 0)
     begin:SetText("Begin")
     begin:SetScript("OnClick", function() f:Hide() ns.StartDream() end)
+    -- The Way Home (night elves only): a pilgrimage back to Teldrassil; the button starts it from the opening.
+    local below = 0
+    if select(2, UnitRace("player")) == "NightElf" then
+        below = 56
+        local pl = f:CreateFontString(nil, "OVERLAY", "GameFontNormal")
+        pl:SetPoint("TOPLEFT", 22, -478)
+        pl:SetText("The Way Home (/shando pilgrimage)")
+        local go = CreateFrame("Button", nil, f, "UIPanelButtonTemplate")
+        go:SetSize(180, 22)
+        go:SetPoint("TOPLEFT", 20, -498)
+        go:SetScript("OnClick", function() f:Hide() ns.PilgrimCommand("") end)
+        go.Refresh = function()
+            local s = ShandoPilgrimage
+            go:SetText(s and s.done and "Walk it again" or s and s.begun and "Begin again" or "Begin the pilgrimage")
+        end
+        items[#items + 1] = go
+        f:SetHeight(540 + below)
+    end
     -- The player's own recordings, only when there are some (none ship with the addon)
     if next(ns.MINE or {}) then
-        items[#items + 1] = Check(f, -476, "My own voice (where recorded)", function() return ShandoMyVoice end,
+        items[#items + 1] = Check(f, -476 - below, "My own voice (where recorded)", function() return ShandoMyVoice end,
             function(on) ShandoMyVoice = on or nil end)
-        items[#items + 1] = Check(f, -502, "...with the night-elf treatment", function() return ShandoMyVoice == "elf" end,
+        items[#items + 1] = Check(f, -502 - below, "...with the night-elf treatment", function() return ShandoMyVoice == "elf" end,
             function(on) ShandoMyVoice = on and "elf" or (ShandoMyVoice and true) or nil end)
-        f:SetHeight(560)
+        f:SetHeight(590 + below)
     end
     local guide = CreateFrame("Button", nil, f, "UIPanelButtonTemplate")
     guide:SetSize(130, 24)

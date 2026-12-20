@@ -4,6 +4,10 @@
 
 ### New
 
+- The Way Home, a pilgrimage for night elves. Begin it from the options or with `/shando pilgrimage`, and a wisp writes the opening across your screen, with the real moon over your house tonight. Then go home: Moonglade if you're a druid, Rut'theran, Darnassus, the Temple of the Moon, the Oracle Glade, Shadowglen and Aldrassil. Each place has its own words, once.
+- Three letters on the way, each written across the screen by a wisp and kept in chat: the White Lady's after a vigil in the temple's moonwell, the Oracle Tree's in its glade, and Aldrassil's in Shadowglen.
+- Elune's own voice: she reads her letter aloud, and at the end of the road, standing still in the Shadowglen moonwell, she speaks the last line herself. Fireflies come, and a flower of light.
+- `/shando pilgrimage ending` replays the ending once you've reached it.
 - The Ancestor: an orc hears an orc ancestor spirit instead of Shan'do, in his own voice and an earthier colour. 70 voiced lines across 13 moments: greeting, new lands, Orgrimmar, twelve places from the Valley of Trials to Durnholde, stillness, water, night, inns, company, kindness, falls and levels.
 - Brief moments in the meditations: on the line they belong to, a leaf lets go, a poppy petal drifts down, sparks or silver motes rise, then fade within seconds. In The ember, the maple leaf falls as she says one lets go. At an inn, a minute into its sound, blossom petals drift by day and embers rise from the hearth by night, once per stay. Switch them off in the options; `/shando drift maple` shows one now.
 - `/shando stats`: a panel of the lines she has said against all she has, per kind, over her lifetime, the last 7 days, the last 3 logins or this login. Type to filter; click a kind to see each of its lines and how often it played.
