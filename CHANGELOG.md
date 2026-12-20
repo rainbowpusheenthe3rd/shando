@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+### New
+
+- The Way Home, a pilgrimage for night elves. Begin it from the options or with `/shando pilgrimage`, and a wisp writes the opening across your screen, with the real moon over your house tonight. Then go home: Moonglade if you're a druid, Rut'theran, Darnassus, the Temple of the Moon, the Oracle Glade, Shadowglen and Aldrassil. Each place has its own words, once.
+- Three letters on the way, each written across the screen by a wisp and kept in chat: the White Lady's after a vigil in the temple's moonwell, the Oracle Tree's in its glade, and Aldrassil's in Shadowglen.
+- Elune's own voice: she reads her letter aloud, and at the end of the road, standing still in the Shadowglen moonwell, she speaks the last line herself. Fireflies come, and a flower of light.
+- `/shando pilgrimage ending` replays the ending once you've reached it.
+
 ## 1.4.1 (28 Nov 2026)
 
 ### Bug fixes
