@@ -17,7 +17,7 @@ Night elves are the people of the druids and the priestesses of Elune, but in ga
 - **Nearly 1,100 voiced lines**, picked so you hear every line of a kind before any of them repeats.
 - **Four guided meditations** of ten to twenty-two minutes, started with `/emerald dream`.
 - **Guided breathing** whenever you stand still outdoors.
-- **A botany lesson for every herb** you gather, from over 300 sourced lines.
+- **A botany lesson for every herb** you gather, climbing the real tree of life, from 320 sourced lines.
 - **Words for the moments that matter**: 25 storied places, your rituals, the healing you give, and the falls you take.
 - **Inns that sound like rest**: a Japanese water garden by day, a hearth fire by night.
 
@@ -112,7 +112,36 @@ Small moments appear on the line they belong to and fade within seconds: in *The
 
 With [Homeland](https://github.com/rainbowpusheenthe3rd/homeland) installed, *The acorn* and *The ember* put their own wreath round your minimap until the frogs fade.
 
-**In short:** four full meditations inside the game. The rest of the time she simply keeps you company, as below.
+**In short:** four full meditations inside the game. Outside them, she teaches you the plants you pick.
+
+---
+
+## Botany as you gather
+
+<p align="center"><a href="https://rainbowpusheenthe3rd.github.io/shando/botany.html"><img src="docs/botany_tree.png" alt="Shan'do's tree of life: land plants, vascular plants, seed plants, flowering plants, monocots and eudicots, down to the daisy, rose, mint, ginseng and lotus families, with fungi and kelp beside them; every herb in the game placed on its branch, and Peacebloom's line in gold" width="900"></a></p>
+<p align="center"><b><a href="https://rainbowpusheenthe3rd.github.io/shando/botany.html">Open the tree and click any herb to hear it</a></b>: her line for it, then a lesson from further up its branch.</p>
+
+### Every herb in the game sits on a real branch of the tree of life, and the more you pick, the further up the tree she takes you.
+
+You've pulled Peacebloom up by the hundred. Shan'do slows you down long enough to look at it. Turn the flower over and the white head turns out to be dozens of tiny flowers packed together. Hold a leaf to the light and its veins branch into a net. Further up the tree, she tells you about the marks on petals that only bees can see, and the green weed of fresh water that every land plant descends from.
+
+Each herb sits in the narrowest real group its look or name supports. Peacebloom is in the daisy family, Briarthorn in the rose family, Silversage among the mints, and the lotuses in their own family. Stranglekelp isn't a plant at all: it's a brown alga. Every gather counts for each group up the herb's line. Its family's lessons open at once, the next group up opens at 10 gathers, and the wider groups at 30, so the more you gather the further her lessons reach, from what you can see in the hand, to how the plant lives, to deep time. There are 320 sourced botany lines, and every herb, rare find and seed has its own lines as well. Once a herb's own lines have been said, they rest for three days and she climbs its family tree instead.
+
+This is Peacebloom, then one line from each step up its branch, as you'd hear them over many gathers:
+
+> *Peacebloom. The first herb most healers ever learn to pick. It asks nothing of you, and it grows wherever there is a little peace to spare.*
+>
+> **Daisy family:** *What looks like one flower here is really dozens of tiny ones, packed into a single head.*
+>
+> **Eudicots:** *Hold a leaf like this to the light. Its veins branch into a net, not straight lines like grass.*
+>
+> **Flowering plants:** *Bees see colours we can't. Many petals carry marks near the centre that only a bee can see, guiding it in.*
+>
+> **Land plants:** *Every plant on land is descended from a green weed of fresh water.*
+>
+> **[▶ Hear Peacebloom climb its branch (66 seconds)](https://rainbowpusheenthe3rd.github.io/shando/audio/botany_peacebloom.mp3)**
+
+**In short:** every herb you pick becomes a small lesson, and over a few hundred gathers you'll have learned real botany. The rest of what she does is smaller and quieter still.
 
 ---
 
@@ -120,19 +149,17 @@ With [Homeland](https://github.com/rainbowpusheenthe3rd/homeland) installed, *Th
 
 ### Day to day, she says one line when something worth noticing happens, and nothing the rest of the time.
 
-**Guided breathing.** Stand still outdoors for a minute and a half and she offers to breathe with you. A soft wind then rises as you breathe in and falls away on a longer breath out, slowing from 11 to 6 breaths a minute. Move and it stops. **[▶ Hear the breathing wind](https://rainbowpusheenthe3rd.github.io/shando/audio/windbreath.mp3)**
+**Guided breathing.** Stand still outdoors for a minute and a half and she offers to breathe with you. Then a wind comes up through dry grass, recorded in mistral gusts in the south of France. It swells as you breathe in and sighs away on a longer breath out, slowing from 11 breaths a minute to 6. Move, and it lets you go. **[▶ Hear the breathing wind](https://rainbowpusheenthe3rd.github.io/shando/audio/windbreath.mp3)**
 
-**Botany as you gather.** Each herb you gather gets a line about the real plant family it belongs to. Peacebloom, for example, sits in the daisy family, among the flowering plants. The more you gather from a family, the wider her lessons go: the next group up opens at 10 gathers and the widest at 30. There are over 300 sourced botany lines, and every herb, rare find and seed has its own lines too. Once a herb's own lines have been said, they rest for three days and she talks about its family instead.
+**Places.** The first time you reach each of 25 sacred or storied places, from Shadowglen to Winterspring, you hear a soft swell from a Japanese water-harp, water dripping into a buried jar, and she says one line. Felwood, for instance, is *wounded, not wicked*. **[▶ Hear a place](https://rainbowpusheenthe3rd.github.io/shando/audio/place3.mp3)**
 
-**Places.** The first time you reach each of 25 sacred or storied places, from Shadowglen to Winterspring, a soft water-harp swell plays and she says one line. Felwood, for instance, is *wounded, not wicked*. **[▶ Hear a place](https://rainbowpusheenthe3rd.github.io/shando/audio/place3.mp3)**
+**Rituals.** Shadowmeld out of combat at night and the music sinks beneath frogs and crickets on a summer swamp. By day it's a glacier river in Patagonia. Type `/sleep` in a barrow den and the Dream plays: rain in an English wood, and thunder far off. Type `/kneel` or `/pray` under the night sky and you're beside a pond in the Dordogne, with a bell. **[▶ Shadowmeld](https://rainbowpusheenthe3rd.github.io/shando/audio/meld.mp3)** · **[▶ The Dream](https://rainbowpusheenthe3rd.github.io/shando/audio/dream.mp3)** · **[▶ The vigil](https://rainbowpusheenthe3rd.github.io/shando/audio/vigil.mp3)**
 
-**Rituals.** Shadowmeld out of combat and the music softens while the sound of the night (or of a river, by day) comes up. Type `/sleep` in a barrow den and the Dream plays. Type `/kneel` or `/pray` under the night sky and a vigil begins. **[▶ Shadowmeld](https://rainbowpusheenthe3rd.github.io/shando/audio/meld.mp3)** · **[▶ The Dream](https://rainbowpusheenthe3rd.github.io/shando/audio/dream.mp3)**
-
-**Kindness.** Heal or buff another player and a small bell rings, followed by a line. Groups, trainers, levels, new forms and finished quests have lines of their own too. **[▶ Hear a kindness](https://rainbowpusheenthe3rd.github.io/shando/audio/kindness1.mp3)**
+**Kindness.** Heal or buff another player and a small bell rings, then a line. Groups, trainers, levels, new forms and finished quests have lines of their own. **[▶ Hear a kindness](https://rainbowpusheenthe3rd.github.io/shando/audio/kindness1.mp3)**
 
 **Falls.** She says one line when you die, one about resting after several deaths close together, and then nothing more about it. Very late at night, and after a long session, she says a line about rest.
 
-**Inns.** Rest at an inn and you hear a Japanese water garden by day, or a hearth fire by night, made from real field recordings that never repeat the same way twice. A minute in, blossom petals drift across the screen by day, or embers rise by night. **[▶ An inn by day](https://rainbowpusheenthe3rd.github.io/shando/audio/inn_day.mp3)** · **[▶ An inn at night](https://rainbowpusheenthe3rd.github.io/shando/audio/inn_night.mp3)**
+**Inns.** Rest at an inn by day and you're in a Japanese garden: water running over stones, drops falling into a stone basin, now and then the knock of bamboo. By night it's a hearth fire, dry grass catching and spitting. Both are real recordings, laid down fresh each time so they never repeat the same way. A minute in, blossom petals drift across the screen by day, or embers rise from the hearth by night. **[▶ An inn by day](https://rainbowpusheenthe3rd.github.io/shando/audio/inn_day.mp3)** · **[▶ An inn at night](https://rainbowpusheenthe3rd.github.io/shando/audio/inn_night.mp3)**
 
 **Stats.** `/shando stats` shows how many of her lines you've heard out of all she has, kind by kind, for all time, the last 7 days, the last 3 logins or this login. Click a kind to see every line and how often it played.
 
