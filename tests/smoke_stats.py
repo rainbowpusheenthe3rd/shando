@@ -4,6 +4,7 @@ r"""Line stats (Stats.lua, ns.LineStats): counts per kind in each window, the fi
 """
 from pathlib import Path
 
+import os
 import lupa.lua51 as lua51
 
 ADDON = Path(__file__).resolve().parent.parent
@@ -44,7 +45,8 @@ for f in ("Lines.lua", "HerbLines.lua", "Stats.lua"):
     load((ADDON / f).read_text(encoding="utf-8"), rns)
 rns.Count = real.eval("function() return 0 end")
 rns.Repeats = real.eval("function() return {} end")
-save = next(Path(r"G:\World of Warcraft\_forever_\WTF\Account\SACREDRAVEN").glob(r"*\Chalice-Moonwater\SavedVariables\Shando.lua"), None)
+# A real character's saved Shando.lua, if you point SHANDO_SAVE at one; skipped otherwise.
+save = Path(os.environ["SHANDO_SAVE"]) if os.environ.get("SHANDO_SAVE") else None
 if save:
     real.execute(save.read_text(encoding="utf-8"))
     for r in list(rns.LineStats(1, None)[0].values())[:12]:
