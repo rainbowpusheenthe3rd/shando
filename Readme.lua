@@ -21,6 +21,7 @@ local TEXT = [[
   - |cffb8c8ff/emerald dream|r (or /dreamemerald): ten to twenty-two minutes of guided meditation into the Emerald Dream, then frogs at the water's edge, fading slowly back to the game's own sound. The world's sounds and music fade while it lasts. Eyes open or closed; move, fight, or type it again to come back. Choose which meditation in the options (Random plays each one you haven't heard before repeating, then each in turn), or press Begin there. If it ever leaves you feeling worse rather than better, stop: that happens to some people with meditation, and it's fine to leave it.
   - |cffb8c8ff/sleep|r in a barrow den: the edges of the world turn green, and the Dream plays until you stand.
   - |cffb8c8ff/kneel|r or |cffb8c8ff/pray|r outdoors at night, or in the Temple of the Moon: moonlight, a bell, and a word.
+  - |cffb8c8ff/shando pilgrimage|r (night elves), or Begin in the options: The Way Home. A wisp writes the opening; then go home to Teldrassil, place by place, with three letters on the way and Elune waiting at the Shadowglen moonwell. |cffb8c8ff/shando pilgrimage ending|r replays the ending.
   - If you fall and walk back as a wisp, the quiet crickets of a night meadow walk with you.
 
 |cffffd100Herbs and skinning|r
