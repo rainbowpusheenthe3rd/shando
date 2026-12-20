@@ -2,7 +2,7 @@
 
 **[Watch the whole story as an animated changelog](https://rainbowpusheenthe3rd.github.io/shando/changelog/)**: every release from the first voice to The Way Home, with the code behind each change.
 
-## Unreleased
+## 1.5.0 (20 Dec 2026)
 
 ### New
 
