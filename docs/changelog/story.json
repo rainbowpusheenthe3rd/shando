@@ -646,11 +646,6 @@
    "tools"
   ]
  },
- "words": {
-  "voices/mine": "the author's own recordings",
-  "voices/elf": "the same recordings with the night-elf treatment",
-  "SACREDRAVEN": "the account"
- },
  "private": [
   "tests/smoke_stats.py"
  ]
