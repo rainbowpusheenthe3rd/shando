@@ -1,25 +1,27 @@
 <p align="center"><img src="docs/banner.png" alt="Shan'do: A night elf spirit guide for quiet moments."></p>
 
 <h1 align="center">Shan'do</h1>
-<p align="center"><i>A voiced spirit guide for World of Warcraft: Forever. She walks beside you, and one night she walks you home.</i></p>
-<p align="center"><b><a href="https://rainbowpusheenthe3rd.github.io/shando/">Listen to her →</a></b></p>
+<p align="center"><b>The night elf spirit guide the game never gave you.</b><br>A voiced druid's companion for World of Warcraft: Forever, with four guided meditations and a pilgrimage home to Teldrassil that ends in Elune's own voice.</p>
+<p align="center"><a href="https://rainbowpusheenthe3rd.github.io/shando/">Listen to her</a> · <a href="https://github.com/rainbowpusheenthe3rd/shando/releases/latest">Download</a> · free, open source, no adverts</p>
 
 <p align="center"><img src="docs/wayhome_bloom.gif" alt="A flower of light opening in the Shadowglen moonwell at the end of The Way Home" width="440"></p>
 
-### A spirit guide who speaks only in the quiet moments, breathes with you when you stop, guides you through four meditations, names the plants you gather, and, if you're a night elf, walks you home to Teldrassil, where Elune herself is waiting.
+### Your night elf has a druid's spirit at her side: she speaks when the world goes quiet, and stays silent when it doesn't.
 
-A free, open-source addon for **World of Warcraft: Forever** (Classic+). There are no adverts, no quest log and nothing to grind. It's one voice that notices the world with you.
+Night elves are the people of the druids and the priestesses of Elune, but in game nobody ever speaks to them about any of it. Shan'do does. She's a spirit teacher ("shan'do" is the night elf word for honoured teacher). She notices the moonwell you're standing in, the herb you've just pulled up and the place you've reached for the first time, and says one line about it in a voiced night elf voice. She never speaks in combat or dungeons, and never more than once every 45 seconds.
 
-**What's inside:**
+**What you get:**
 
-- **The Way Home:** a pilgrimage for night elves, back to where you were born, with Elune's own voice at the end. *New in 1.5.0.*
-- **The Ancestor:** an orc hears an orc ancestor spirit instead, with 70 lines in his own voice. *New in 1.5.0.*
-- **Nearly 1,100 voiced lines** in Shan'do's voice, chosen so you hear every line of a kind before any repeats.
-- **Four guided meditations**, ten to twenty-two minutes each, with captions and real field recordings.
-- **A breath when you stop:** a wind that breathes with you.
-- **Botany as you gather:** every herb set on the real tree of life, with over 300 sourced lines.
-- **Rituals, places, kindness and hard days:** 25 storied places, shadowmeld, sleep and prayer, a word when you heal a stranger and when you fall.
-- **Real places to rest:** inns sound of a Japanese garden by day and a hearth fire by night, with petals or embers drifting past.
+- **The Way Home** *(new in 1.5.0)*: night elves walk back to Teldrassil, receive three letters, and hear Elune read hers aloud.
+- **The Ancestor** *(new in 1.5.0)*: orc characters get an orc ancestor spirit instead, with 70 lines in his own voice.
+- **Nearly 1,100 voiced lines**, picked so you hear every line of a kind before any of them repeats.
+- **Four guided meditations** of ten to twenty-two minutes, started with `/emerald dream`.
+- **Guided breathing** whenever you stand still outdoors.
+- **A botany lesson for every herb** you gather, from over 300 sourced lines.
+- **Words for the moments that matter**: 25 storied places, your rituals, the healing you give, and the falls you take.
+- **Inns that sound like rest**: a Japanese water garden by day, a hearth fire by night.
+
+The biggest new thing is the pilgrimage, so it comes first.
 
 ---
 
@@ -27,61 +29,55 @@ A free, open-source addon for **World of Warcraft: Forever** (Classic+). There a
 
 <p align="center"><img src="docs/wayhome_temple.jpg" alt="Looking up at the statue of Elune in the Temple of the Moon, light pouring from her raised hands" width="720"></p>
 
-### Go home. Stand in her light. Be told you were loved before you could remember it.
+### A pilgrimage for night elves: walk back to the glade where you were born, and Elune speaks to you at the end of it.
 
-You left Teldrassil at level ten and never went back. The Way Home is a pilgrimage back: from the cities of the short-lived races, across the sea, through Darnassus and the Temple of the Moon, to the glade where you were born.
+Your character left Teldrassil at level ten and never went back. The Way Home gives you a reason to go: a walk from wherever you are now, across the sea, through Darnassus and the Temple of the Moon, to the Shadowglen moonwell where you began.
 
-It's a road of reconciliation. On the way you keep a vigil in the moonwell and give your light away, the way the moon does. Then you receive three letters: one from the goddess, one from the oldest tree on the island, and one from the tree that held you while you slept. At the end, standing still in the water where you began, Elune speaks to you herself.
-
-There's no quest, no reward and no map pin. It's about remembering, healing, and the light you carry home.
-
-**Hear her.** This is the White Lady reading part of her letter, in the voice made for her alone:
+It isn't a quest. There's no reward, no map pin and no timer. You walk it at your own pace, and each place on the road has its own words for you, written across the screen as you arrive. Three letters find you on the way: from Elune herself, from the Oracle Tree, and from Aldrassil, the great tree you slept under as a child. Elune's is spoken. This is her, reading part of it:
 
 > *"I have never gone. Emptying is not ending. It is the half of the circle that makes room."*
->
-> **[▶ Listen to Elune (13 s)](https://rainbowpusheenthe3rd.github.io/shando/audio/elune_never_gone.mp3)**
+> **[▶ Hear Elune (13 seconds)](https://rainbowpusheenthe3rd.github.io/shando/audio/elune_never_gone.mp3)**
 
 <p align="center"><img src="docs/wayhome_glade.gif" alt="Light gathering over a night elf druid in the Oracle Glade as a letter is written" width="280"> <img src="docs/wayhome_vigil.jpg" alt="The vigil: a druid standing in the moonwell of the Temple of the Moon, giving her mana away as healing" width="420"></p>
 
-### What happens on the road
+### How the pilgrimage goes, step by step
 
-- **It begins where you are.** Press **Begin the pilgrimage** in Shan'do's options, or type `/shando pilgrimage`. A wisp writes the opening across your screen, line by line, and in it is the real moon over your house tonight: how much of her is lit, and, while she's filling, how many nights until she's full.
-- **The road speaks as you walk it.** Each place has its own words, once:
-  - Moonglade, if you're a druid: cold water, wet grass, and the lake that keeps the moon twice.
-  - Rut'theran, where the roots of Teldrassil come down to the sea.
-  - Darnassus and the Temple of the Moon.
-  - The Oracle Glade, the oldest listening place on the island.
-  - Shadowglen and Aldrassil, where you were very small.
-- **A vigil in the temple's moonwell.** Healers (druids, priests, paladins and shamans) give their mana away as healing, the way the moon gives her light away each month. Everyone else stands in the water and waits. Stay still, and the White Lady's letter comes.
-- **Three letters, written in light.** A wisp writes each one across the screen, from the White Lady, the Oracle Tree and Aldrassil, and every letter is kept in chat to read again. When a letter ends, its light gathers into a flower around a small moon (three, five, six or eight petals, as real flowers count them), turns once, and fades.
-- **Elune speaks.** She reads her letter aloud. Her voice is low, slow and vast, in a room that swells and fades around her like a tide.
-- **The end of the road.** Stand still in the Shadowglen moonwell. The fireflies come, and Elune says the last line herself.
+1. **You start it when you're ready.** Press **Begin the pilgrimage** in Shan'do's options, or type `/shando pilgrimage`. A wisp writes the opening across your screen, line by line. It includes the real moon over your house tonight: how much of her is lit and, while she's filling, how many nights until she's full.
+2. **You travel to Teldrassil.** Druids are sent to Moonglade first, and from there to Rut'theran, where the roots of Teldrassil come down to the sea. Everyone else heads straight for the island.
+3. **You keep a vigil in the Temple of the Moon.** Stand in the moonwell in the middle of the temple. If you're a healer (druid, priest, paladin or shaman), heal the people around you, giving your mana away the way the moon gives her light away each month. If you're not, stand in the water. Stay still for a while, and Elune's letter is written across the screen while she reads it aloud.
+4. **You visit the Oracle Glade.** It's the oldest listening place on the island, and the Oracle Tree has a letter for you there.
+5. **You go home to Shadowglen.** Under Aldrassil, the tree that held you as a child leaves you its letter.
+6. **You stand in the Shadowglen moonwell.** This is the end of the road. Stand still in the water: fireflies gather, and Elune speaks the last line herself.
+
+Each letter is kept in chat so you can read it again. When a letter ends, its light gathers into a flower around a small moon (three, five, six or eight petals, as real flowers have), turns once and fades.
 
 <p align="center"><img src="docs/wayhome_gardens.jpg" alt="The Temple Gardens of Darnassus, Elune's statue in a column of light" width="360"> <img src="docs/wayhome_shadowglen.jpg" alt="A druid in cat form running through Shadowglen towards Aldrassil" width="360"></p>
 <p align="center"><img src="docs/wayhome_moonwell.jpg" alt="A night elf druid standing in the Shadowglen moonwell at night, fireflies in the air" width="720"></p>
 
-Every part plays once per character. `/shando pilgrimage ending` replays the ending once you've reached it, and the button in the options lets you walk it again.
+Every part plays once per character. `/shando pilgrimage ending` replays the ending, and the button in the options lets you walk it again.
+
+**In short:** one evening's walk home to Teldrassil, three letters, and the goddess's own voice at the end. That's for night elves. Orcs get a guide of their own.
 
 ---
 
 ## The Ancestor
 
-### If you play an orc, you're not alone either.
+### For orcs: an ancestor spirit who survived the internment camps, and talks to you about the land your people fought for.
 
-An orc character hears an ancestor spirit instead of Shan'do: an old warrior who walked out of the internment camps and remembers Draenor. He has his own voice, weathered and warm, a voice by a fire in a canyon, and an earthier colour in chat. His 70 lines cover 13 moments: greetings, new lands, Orgrimmar, twelve places from the Valley of Trials to Durnholde Keep, stillness, water, night, inns, company, kindness, falls and levels.
+Play an orc and you won't hear Shan'do. You hear an old warrior spirit instead, who remembers Draenor and the camps, and speaks about Durotar as somewhere his people chose to stay. He has his own voice, weathered and low, and his lines appear in chat in a warm amber. His 70 lines cover 13 moments: logging in, new lands, Orgrimmar, twelve places from the Valley of Trials to Durnholde Keep, standing still, water, night, inns, company, kindness, falls and levels.
 
-**Hear him:**
+| Moment | Line | Listen |
+|---|---|---|
+| Logging in | *"Throm-ka, young one. The road is where you left it."* | [▶ play](https://rainbowpusheenthe3rd.github.io/shando/audio/ancestor_login1.mp3) |
+| Durnholde Keep | *"Durnholde. Our people were kept here behind walls. The walls are still standing. So are we."* | [▶ play](https://rainbowpusheenthe3rd.github.io/shando/audio/ancestor_place11.mp3) |
+| Water | *"In the camps we were given water in buckets and told to be grateful. This water belongs to no one."* | [▶ play](https://rainbowpusheenthe3rd.github.io/shando/audio/ancestor_water4.mp3) |
+| A fall | *"Even Grom fell, young one. What matters is what the falling was for."* | [▶ play](https://rainbowpusheenthe3rd.github.io/shando/audio/ancestor_death4.mp3) |
 
-| Line | Listen |
-|---|---|
-| *"Throm-ka, young one. The road is where you left it."* | [▶ greeting](https://rainbowpusheenthe3rd.github.io/shando/audio/ancestor_login1.mp3) |
-| *"Durnholde. Our people were kept here behind walls. The walls are still standing. So are we."* | [▶ Durnholde Keep](https://rainbowpusheenthe3rd.github.io/shando/audio/ancestor_place11.mp3) |
-| *"In the camps we were given water in buckets and told to be grateful. This water belongs to no one."* | [▶ water](https://rainbowpusheenthe3rd.github.io/shando/audio/ancestor_water4.mp3) |
-| *"Even Grom fell, young one. What matters is what the falling was for."* | [▶ a fall](https://rainbowpusheenthe3rd.github.io/shando/audio/ancestor_death4.mp3) |
+*Moment:* what you were doing when he spoke. *Line:* his words, from `lines_orc.tsv`. *Listen:* the recording as it ships, on the sound page.
 
-*Line:* the words he says, from `lines_orc.tsv`. *Listen:* the recording as it ships in the addon, on the sound page.
+He doesn't do herbs or meditations yet: for an orc the herbs stay quiet, and the meditations are still in Shan'do's voice.
 
-Herbs and the meditations aren't his yet. For an orc the herbs stay quiet, and the meditations are still in Shan'do's voice.
+**In short:** an orc ancestor with 70 voiced lines. Everyone else, whatever their race, has the meditations.
 
 ---
 
@@ -89,73 +85,58 @@ Herbs and the meditations aren't his yet. For an orc the herbs stay quiet, and t
 
 <p align="center"><img src="docs/emerald/curseforge_main.jpg" alt="The moonwell meditation at Auberdine, in the rain, with its caption" width="720"></p>
 
-### Ten to twenty-two minutes of stillness, inside the game.
+### Ten to twenty-two minutes of guided meditation, spoken by Shan'do while you stay still in the game world.
 
-Type `/emerald dream` for *The clearing*, *The moonwell*, *The acorn* or *The ember*. She guides you gently, then the frogs come in at the water's edge and fade slowly back to the game's own sound. The world's music and ambience step aside while she speaks. Each line has a soft caption, for eyes left open, and moving or combat ends it at once.
+Type `/emerald dream` and pick *The clearing*, *The moonwell*, *The acorn* or *The ember*. The game's music and ambience fade out, and she talks you through it slowly, with each line also shown as a soft caption in case your eyes are open. At the end, frogs start up at the water's edge and the game's own sound slowly comes back. Moving or entering combat ends it at once.
+
+Small moments appear on the line they belong to and fade within seconds: in *The ember* a maple leaf lets go as she says that one does, a poppy petal drifts down, and sparks or silver motes rise.
 
 <p align="center"><img src="docs/emerald/moonwell_breath.jpg" alt="A meditation caption on a grassy slope: breathe in gently, as if smelling a flower by the water" width="640"></p>
-
-On the line they belong to, small moments drift across the screen: in *The ember* a maple leaf lets go as she says one does, a poppy petal falls, and sparks or silver motes rise and fade within seconds.
-
 <p align="center"><img src="docs/dream_wreaths.png" alt="With Homeland, the minimap wears each meditation's own wreath: The acorn and The ember" width="720"></p>
 
-With [Homeland](https://github.com/rainbowpusheenthe3rd/homeland) installed, *The acorn* and *The ember* dress your minimap in their own wreaths until the frogs fade.
+With [Homeland](https://github.com/rainbowpusheenthe3rd/homeland) installed, *The acorn* and *The ember* put their own wreath round your minimap until the frogs fade.
+
+**In short:** four full meditations inside the game. The rest of the time she simply keeps you company, as below.
 
 ---
 
 ## Everything else she does
 
-### A companion, not a quest tracker.
+### Day to day, she says one line when something worth noticing happens, and nothing the rest of the time.
 
-She speaks at quiet moments only: never in combat or dungeons, and never closer than 45 seconds apart (you can change that). She always says the line you've heard least, so you hear every line of a kind before any repeats, and no line twice in one login.
+**Guided breathing.** Stand still outdoors for a minute and a half and she offers to breathe with you. A soft wind then rises as you breathe in and falls away on a longer breath out, slowing from 11 to 6 breaths a minute. Move and it stops. **[▶ Hear the breathing wind](https://rainbowpusheenthe3rd.github.io/shando/audio/windbreath.mp3)**
 
-### A breath when you stop.
+**Botany as you gather.** Each herb you gather gets a line about the real plant family it belongs to. Peacebloom, for example, sits in the daisy family, among the flowering plants. The more you gather from a family, the wider her lessons go: the next group up opens at 10 gathers and the widest at 30. There are over 300 sourced botany lines, and every herb, rare find and seed has its own lines too. Once a herb's own lines have been said, they rest for three days and she talks about its family instead.
 
-Stand still outdoors for a minute and a half and she offers a breath. Then a wind breathes with you, the out-breath longer than the in-breath. Moving ends it. **[▶ Listen to the breathing wind](https://rainbowpusheenthe3rd.github.io/shando/audio/windbreath.mp3)**
+**Places.** The first time you reach each of 25 sacred or storied places, from Shadowglen to Winterspring, a soft water-harp swell plays and she says one line. Felwood, for instance, is *wounded, not wicked*. **[▶ Hear a place](https://rainbowpusheenthe3rd.github.io/shando/audio/place3.mp3)**
 
-### Botany as you gather.
+**Rituals.** Shadowmeld out of combat and the music softens while the sound of the night (or of a river, by day) comes up. Type `/sleep` in a barrow den and the Dream plays. Type `/kneel` or `/pray` under the night sky and a vigil begins. **[▶ Shadowmeld](https://rainbowpusheenthe3rd.github.io/shando/audio/meld.mp3)** · **[▶ The Dream](https://rainbowpusheenthe3rd.github.io/shando/audio/dream.mp3)**
 
-Every herb has its place on the real tree of life. Peacebloom sits in the daisy family, among the eudicots, the flowering plants, the seed plants, the vascular plants and the land plants, and each gather counts for every group up its line. The herb's family opens at once, the next group up at 10 gathers within it, and the wider groups at 30. You learn what you can see in it, how it lives, and where it sits in the long history of plants. There are over 300 sourced botany lines, and every herb, rare find and seed has its own lines too. A herb's own lines rest for three days once said, and she talks about its family while they do.
+**Kindness.** Heal or buff another player and a small bell rings, followed by a line. Groups, trainers, levels, new forms and finished quests have lines of their own too. **[▶ Hear a kindness](https://rainbowpusheenthe3rd.github.io/shando/audio/kindness1.mp3)**
 
-### The places that matter.
+**Falls.** She says one line when you die, one about resting after several deaths close together, and then nothing more about it. Very late at night, and after a long session, she says a line about rest.
 
-The first visit to each of 25 sacred or storied places, from Shadowglen to Winterspring, gets a soft swell and one line. Felwood is *wounded, not wicked*. **[▶ Listen to a place](https://rainbowpusheenthe3rd.github.io/shando/audio/place3.mp3)**
+**Inns.** Rest at an inn and you hear a Japanese water garden by day, or a hearth fire by night, made from real field recordings that never repeat the same way twice. A minute in, blossom petals drift across the screen by day, or embers rise by night. **[▶ An inn by day](https://rainbowpusheenthe3rd.github.io/shando/audio/inn_day.mp3)** · **[▶ An inn at night](https://rainbowpusheenthe3rd.github.io/shando/audio/inn_night.mp3)**
 
-### Rituals you choose.
+**Stats.** `/shando stats` shows how many of her lines you've heard out of all she has, kind by kind, for all time, the last 7 days, the last 3 logins or this login. Click a kind to see every line and how often it played.
 
-Shadowmeld out of combat and the music softens while the night comes close. Type `/sleep` in a barrow den and the Dream plays. `/kneel` or `/pray` under the night sky for a vigil. **[▶ Shadowmeld](https://rainbowpusheenthe3rd.github.io/shando/audio/meld.mp3)** · **[▶ The Dream](https://rainbowpusheenthe3rd.github.io/shando/audio/dream.mp3)**
-
-### The good you do, noticed.
-
-Healing or blessing another player gets a bell and a word. Groups, trainers, levels, new forms and finished quests each have their own lines. **[▶ Listen to a kindness](https://rainbowpusheenthe3rd.github.io/shando/audio/kindness1.mp3)**
-
-### Gentle on hard days.
-
-One word when you fall, one about rest after several falls, then quiet. Late at night, and after a long day's road, she has a word of care.
-
-### Real places to rest.
-
-Inns sound of a Japanese garden by day and a hearth fire by night, built from real field recordings that never loop the same way twice. A minute into your rest, blossom petals drift past by day, or embers rise from the hearth by night. **[▶ An inn by day](https://rainbowpusheenthe3rd.github.io/shando/audio/inn_day.mp3)** · **[▶ An inn at night](https://rainbowpusheenthe3rd.github.io/shando/audio/inn_night.mp3)**
-
-### See what you've heard.
-
-`/shando stats` opens a panel showing how many of her lines you've heard out of all she has, kind by kind: over her lifetime, the last 7 days, the last 3 logins or this login. Click a kind to see each line and how often it played.
+**In short:** short, voiced lines at the right moments, and quiet the rest of the time. Here's why she exists at all.
 
 ---
 
 ## Why
 
-Azeroth is full of quiet beauty the game never points at: moonwells in the rain, the barrow dens, the herbs you pull up by the hundred without a second look, the island you left at level ten and never went back to. Night elves are the race of the druids, the Sentinels and Elune's priestesses, yet the game gives them no voice for any of it, and no reason to go home. Shan'do is that voice. She's a druid's spirit who notices the world with you, keeps you company in the slow parts, walks you home when you're ready, and leaves you a little calmer than you were.
+The game is full of places worth stopping for, like moonwells in the rain, the barrow dens and the island you left at level ten, and it never points at any of them. Night elves are the race of the druids and the priestesses of Elune, yet nothing in the game speaks to them about either. Shan'do is the druid's teacher who does: she points at the world, keeps you company on the slow stretches, and when you're ready, takes you home.
 
-## In short
+## Everything in one paragraph
 
-Shan'do gives you a voice beside you in the quiet moments, with nearly 1,100 lines that rarely repeat. She guides you through four meditations, breathes with you when you stop, and teaches you the plants you gather. She greets the places that matter and notices the good you do. An orc gets his own ancestor spirit. And if you're a night elf, she walks you home to Teldrassil, where Elune reads you her letter and speaks the last line herself.
+Shan'do is a voiced night elf spirit guide with nearly 1,100 lines, spoken only in quiet moments. She runs four guided meditations, breathes with you when you stand still, teaches you the botany of every herb you gather, and greets 25 storied places. Orcs get an ancestor spirit of their own with 70 lines. Night elves can walk The Way Home to Teldrassil, collecting three letters on the way, and hear Elune read hers aloud and speak the last line herself.
 
 ## Download
 
 1. Install it from CurseForge, or get **[the latest release](https://github.com/rainbowpusheenthe3rd/shando/releases/latest)** (the `Shando-vX.Y.Z.zip` under Assets).
 2. Unzip it into your game's `Interface\AddOns` folder, so you have `AddOns\Shando\Shando.toc`.
-3. Restart the game fully the first time, so its saved settings are created.
+3. Restart the game fully the first time, so its saved settings are created. Then type `/shando help` for the in-game guide.
 
 | Command | What it does |
 |---|---|
@@ -164,7 +145,7 @@ Shan'do gives you a voice beside you in the quiet moments, with nearly 1,100 lin
 | `/shando pilgrimage ending` | replay the ending, once you've reached it |
 | `/emerald dream` | a guided meditation (choose which in the options) |
 | `/shando stats` | the lines you've heard, kind by kind |
-| `/shando drift maple` | see one of the drifting moments now |
+| `/shando drift maple` | show one of the drifting moments now |
 | `/shando quieter` | speak less often (down to a quarter) |
 | `/shando nearer` | speak more often (up to four times) |
 | `/shando help` | the in-game guide |
