@@ -2,12 +2,20 @@
 
 ## Unreleased
 
-- The Ancestor: an orc hears an orc ancestor spirit instead of Shan'do, in an earthier colour. A first set of 92 lines across 13 moments (greeting, new lands, Orgrimmar, twelve places from the Valley of Trials to Durnholde, stillness, water, night, inns, company, kindness, falls and levels), shown as subtitles until they are voiced.
+### New
 
+- The Ancestor: an orc hears an orc ancestor spirit instead of Shan'do, in his own voice and an earthier colour. 70 voiced lines across 13 moments: greeting, new lands, Orgrimmar, twelve places from the Valley of Trials to Durnholde, stillness, water, night, inns, company, kindness, falls and levels.
+- Brief moments in the meditations: on the line they belong to, a leaf lets go, a poppy petal drifts down, sparks or silver motes rise, then fade within seconds. In The ember, the maple leaf falls as she says one lets go. At an inn, a minute into its sound, blossom petals drift by day and embers rise from the hearth by night, once per stay. Switch them off in the options; `/shando drift maple` shows one now.
 - `/shando stats`: a panel of the lines she has said against all she has, per kind, over her lifetime, the last 7 days, the last 3 logins or this login. Type to filter; click a kind to see each of its lines and how often it played.
-- A heal or buff on an NPC is no longer counted as a kindness: only other players are.
+
+### Changes
+
 - No line is said twice in one login. When every line of a kind has been said this login, she stays quiet until the next.
 - A herb's own lines rest three days once said. When they're all resting, she speaks from its botany instead, its own family first and then up the tree.
+
+### Bug fixes
+
+- A heal or buff on an NPC is no longer counted as a kindness: only other players are.
 
 ## 1.4.1 (28 Nov 2026)
 
