@@ -1,0 +1,649 @@
+{
+ "title": "Shan'do: the changelog",
+ "heading": "How a night elf spirit guide learned to speak, and to walk you home",
+ "intro": "Shan'do is a voiced spirit guide for World of Warcraft: Forever. Press Play to watch her grow from a first release of quiet lines into four meditations, a botany of every herb, an orc ancestor and a pilgrimage home to Teldrassil. Each circle on the map is one part of the addon, and it swells as its code grows.",
+ "groups": [
+  {
+   "id": "voice",
+   "name": "What she says",
+   "says": "Every line, in Shan'do's voice and the Ancestor's.",
+   "mods": [
+    "Lines.lua",
+    "LinesOrc.lua",
+    "HerbLines.lua",
+    "Mine.lua"
+   ]
+  },
+  {
+   "id": "mind",
+   "name": "When she speaks",
+   "says": "The guide's mind: quiet moments, places, rituals, meditations and memory.",
+   "mods": [
+    "Shando.lua",
+    "Stats.lua"
+   ]
+  },
+  {
+   "id": "herbs",
+   "name": "Herbs and botany",
+   "says": "A line when you gather, and each herb's place on the tree of life.",
+   "mods": [
+    "Herbs.lua"
+   ]
+  },
+  {
+   "id": "home",
+   "name": "The Way Home",
+   "says": "The night elf pilgrimage: its words, letters, wisp and flower.",
+   "mods": [
+    "Pilgrimage.lua",
+    "PilgrimageText.lua"
+   ]
+  },
+  {
+   "id": "world",
+   "name": "Sound and sight",
+   "says": "Real field recordings and the moments that drift across the screen.",
+   "mods": [
+    "Ambience.lua",
+    "Drift.lua"
+   ]
+  },
+  {
+   "id": "ui",
+   "name": "Settings and guide",
+   "says": "The options, the in-game guide and the minimap button.",
+   "mods": [
+    "Options.lua",
+    "Readme.lua",
+    "Minimap.lua",
+    "Shando.toc"
+   ]
+  },
+  {
+   "id": "tests",
+   "name": "Tests",
+   "says": "Smoke tests that run the addon outside the game.",
+   "mods": [
+    "tests/smoke_emerald.py",
+    "tests/smoke_drift.py",
+    "tests/smoke_pilgrimage.py",
+    "tests/smoke_botany_tree.py",
+    "tests/smoke_reload.py",
+    "tests/smoke_stats.py",
+    "tests/smoke_botany_rest.py"
+   ]
+  },
+  {
+   "id": "tools",
+   "name": "Tools and site",
+   "says": "The Ancestor's voice tools and the sound page.",
+   "mods": [
+    "tools/orcvoice.py",
+    "tools/lines_orc.py",
+    "docs/index.html"
+   ]
+  }
+ ],
+ "mods": {
+  "Lines.lua": [
+   "Her lines",
+   "Nearly 1,100 lines in Shan'do's voice, by kind."
+  ],
+  "LinesOrc.lua": [
+   "The Ancestor's lines",
+   "The orc ancestor spirit's 70 lines."
+  ],
+  "HerbLines.lua": [
+   "Herb lines",
+   "Every herb, rare find and seed, and over 300 botany lines."
+  ],
+  "Mine.lua": [
+   "My own voice",
+   "Lines recorded in the player's own voice; empty in the published addon."
+  ],
+  "Shando.lua": [
+   "The guide",
+   "When she speaks, what she picks, the rituals, places and meditations."
+  ],
+  "Stats.lua": [
+   "Line stats",
+   "The /shando stats panel."
+  ],
+  "Herbs.lua": [
+   "Herbs",
+   "Gathering and skinning lines, and the botany that climbs each herb's lineage."
+  ],
+  "Pilgrimage.lua": [
+   "The pilgrimage",
+   "Where you are on the way home, the wisp's writing, the flower and the ending."
+  ],
+  "PilgrimageText.lua": [
+   "The pilgrimage's words",
+   "Each place's words and the three letters."
+  ],
+  "Ambience.lua": [
+   "Soundscapes",
+   "Single sounds laid over the real recordings so they never loop the same way."
+  ],
+  "Drift.lua": [
+   "Drifting moments",
+   "Leaves, petals, sparks and motes that cross the screen and fade."
+  ],
+  "Options.lua": [
+   "Options",
+   "The settings window."
+  ],
+  "Readme.lua": [
+   "In-game guide",
+   "The /shando help pages."
+  ],
+  "Minimap.lua": [
+   "Minimap button",
+   "Half-opacity button: guide, rest, drag."
+  ],
+  "Shando.toc": [
+   "Addon file",
+   "What the game loads, and the saved settings."
+  ],
+  "tools/orcvoice.py": [
+   "Ancestor voice",
+   "Records the Ancestor's lines in his chosen voice."
+  ],
+  "tools/lines_orc.py": [
+   "Ancestor lines tool",
+   "Builds LinesOrc.lua from the reviewed lines."
+  ],
+  "docs/index.html": [
+   "Sound page",
+   "The listening page on GitHub Pages."
+  ]
+ },
+ "chapters": [
+  {
+   "t": "1.0.0: a first voice",
+   "d": "The first public release: a night elf spirit guide who speaks at quiet moments, greets storied places, offers a breath when you stop, and keeps rituals you choose. Herbalore's herb voices were folded in.",
+   "steps": [
+    "358a95e",
+    "11cf26a",
+    "9643b1b",
+    "6ccb06c",
+    "37bc3fe",
+    "4e82173",
+    "524d821",
+    "6527e78",
+    "a4ec521",
+    "30121e9",
+    "395074d"
+   ]
+  },
+  {
+   "t": "1.1.0: the Emerald Dream",
+   "d": "/emerald dream: two guided meditations, each about ten minutes of guidance and then about ten of frogs at the water's edge. Moving ends one at once. The source moved into this repo.",
+   "steps": [
+    "0b0c54c",
+    "12808f0",
+    "f353765",
+    "6733bca",
+    "9d3c65f",
+    "bac6f64",
+    "babc330",
+    "293db7e",
+    "07a5b6c",
+    "ab4a74e",
+    "26e1840",
+    "28af5ea",
+    "dc69916"
+   ]
+  },
+  {
+   "t": "Pictures of the moonwell",
+   "d": "Pictures of The moonwell meditation in game, at Auberdine in the rain, for the changelog and CurseForge.",
+   "steps": [
+    "5682ce7",
+    "a921517"
+   ]
+  },
+  {
+   "t": "1.2.0: twice as much to say",
+   "d": "Twice as much to say: 574 new lines, botany as you gather, less repetition, a longer wait as lines repeat, and kindness only for others.",
+   "steps": [
+    "b4d12c0",
+    "8cc2c39",
+    "6966629",
+    "950726b",
+    "cb9f866",
+    "1925edb",
+    "5782eae",
+    "6a41e98",
+    "8ef2a6f",
+    "6bb5e07",
+    "1b8e74c",
+    "67b6129"
+   ]
+  },
+  {
+   "t": "1.2.1: a better memory",
+   "d": "Fixes: no kind words over a defeated cultist, no kindness for healing yourself, a memory that no longer forgets every third login, and music that comes back after Shadowmeld.",
+   "steps": [
+    "f7ffa75",
+    "cb40033",
+    "0c3a458",
+    "2f79abb",
+    "868d46d",
+    "3cd2cc7",
+    "31e400d",
+    "cd9ce61",
+    "572c346",
+    "5daebc8"
+   ]
+  },
+  {
+   "t": "1.3.0: The acorn and the tree of life",
+   "d": "A third meditation, The acorn, under an old oak; 290 sourced botany lines on a Linnaean tree; and, with Homeland, a wreath round the minimap while a meditation plays.",
+   "steps": [
+    "b113619",
+    "362b139",
+    "b0198a0",
+    "2bc3281",
+    "d01e46f",
+    "ea6b946",
+    "7cfff3a",
+    "2216bb1",
+    "a9bbab4",
+    "3990dcb",
+    "57f10a1",
+    "9fdeff1"
+   ]
+  },
+  {
+   "t": "1.4.0: The ember",
+   "d": "A fourth meditation, The ember, by a small autumn fire.",
+   "steps": [
+    "eb52947",
+    "7ef02b8",
+    "16b62bc",
+    "e6a6f1c"
+   ]
+  },
+  {
+   "t": "1.4.1: small mends",
+   "d": "Wreaths handed back once, and only if borrowed; a /reload no longer makes her lines new again.",
+   "steps": [
+    "2fd43ee",
+    "4972056",
+    "69de6ca",
+    "e3d7132",
+    "f01321c"
+   ]
+  },
+  {
+   "t": "1.5.0: hearing less twice",
+   "d": "/shando stats shows what you've heard. No line twice in one login, a herb's lines rest three days, and a heal on an NPC is no longer a kindness.",
+   "steps": [
+    "0d4c262",
+    "17de554",
+    "c7e8b20"
+   ]
+  },
+  {
+   "t": "1.5.0: the Ancestor",
+   "d": "An orc hears an orc ancestor spirit instead of Shan'do. 92 lines were written, reviewed line by line, and 70 kept and voiced.",
+   "steps": [
+    "9c4d872",
+    "5c84ab0",
+    "928aeb5",
+    "1afc15f",
+    "f9303a3"
+   ]
+  },
+  {
+   "t": "1.5.0: drifting moments and The Way Home",
+   "d": "Leaves, petals and embers drift on their lines. Then the pilgrimage: a night elf walks home to Teldrassil, three letters are written in light, and Elune reads hers aloud and speaks the last line herself.",
+   "steps": [
+    "3bdf228",
+    "ee92154",
+    "98187e4",
+    "a5adf01"
+   ]
+  }
+ ],
+ "steps": {
+  "358a95e": [
+   "First public release",
+   ""
+  ],
+  "11cf26a": [
+   "Update from the source repo",
+   ""
+  ],
+  "9643b1b": [
+   "Update from the source repo",
+   ""
+  ],
+  "6ccb06c": [
+   "Update from the source repo",
+   ""
+  ],
+  "37bc3fe": [
+   "Update from the source repo",
+   ""
+  ],
+  "4e82173": [
+   "Update from the source repo",
+   ""
+  ],
+  "524d821": [
+   "Update from the source repo",
+   ""
+  ],
+  "6527e78": [
+   "Update from the source repo",
+   ""
+  ],
+  "a4ec521": [
+   "Update from the source repo",
+   ""
+  ],
+  "30121e9": [
+   "Update from the source repo",
+   ""
+  ],
+  "395074d": [
+   "Update from the source repo",
+   ""
+  ],
+  "0b0c54c": [
+   "Shando: the source of truth moves here from the private wow-market repo, with packaging",
+   ""
+  ],
+  "12808f0": [
+   "Shando 1.1.0: /emerald dream, a nine-minute guided meditation into the Emerald Dream",
+   ""
+  ],
+  "f353765": [
+   "Shando: /dreamemerald and /emeralddream also start the Dream",
+   ""
+  ],
+  "6733bca": [
+   "Shando: the Emerald Dream at fifteen minutes, gentler, ending with the swamp frogs",
+   ""
+  ],
+  "9d3c65f": [
+   "Shando: the Emerald Dream's 23 lines in the designed night-elf voice (VoxCPM2)",
+   ""
+  ],
+  "bac6f64": [
+   "Shando: the Emerald Dream as ten minutes of guidance and ten of frogs, then a slow fade",
+   ""
+  ],
+  "babc330": [
+   "Shando: Luke's silver moth in the Dream's clearing (line 12); lines 13-14 a few seconds later to keep their gaps",
+   ""
+  ],
+  "293db7e": [
+   "Shando: lines 12-13 of the Emerald Dream re-voiced (the clearing, the silver moth)",
+   ""
+  ],
+  "07a5b6c": [
+   "Shando: meditations as a list (ns.DREAMS) with a picker in the options; frogs only after her introduction",
+   ""
+  ],
+  "ab4a74e": [
+   "Shando: The short walk (a second meditation, from the first version's takes); moving stops at once and she says why",
+   ""
+  ],
+  "26e1840": [
+   "Shando: The short walk out of the picker (it was the clearing's first draft, not a different meditation); its takes stay",
+   ""
+  ],
+  "28af5ea": [
+   "Shando: the unused Short walk clips stay out of the release zip",
+   ""
+  ],
+  "dc69916": [
+   "Shando: The moonwell (a second meditation, kind well), and the four lines voiced",
+   ""
+  ],
+  "5682ce7": [
+   "Shando: two screenshots of The moonwell in game (Auberdine, in the rain) for the 1.1.0 changelog",
+   ""
+  ],
+  "a921517": [
+   "CurseForge main image: the moonwell caption at Auberdine in the rain (names blurred)",
+   ""
+  ],
+  "b4d12c0": [
+   "The Dream: moving fades her current line out, then she says you've come back",
+   ""
+  ],
+  "8cc2c39": [
+   "Elune-adore said \"Elune ador-ey\", not the English \"adore\" (seven lines re-recorded)",
+   ""
+  ],
+  "6966629": [
+   "A lifetime tally of every line said (ShandoHeard, ShandoHeardLog), for auditing repeats",
+   ""
+  ],
+  "950726b": [
+   "Kindness only for spells that went to someone else",
+   ""
+  ],
+  "cb9f866": [
+   "230 new lines from the line editor review",
+   ""
+  ],
+  "1925edb": [
+   "Lines picked by lifetime count; ambient lines back off over a three-session cycle",
+   ""
+  ],
+  "5782eae": [
+   "Night elf voices for the new lines",
+   ""
+  ],
+  "6a41e98": [
+   "344 more lines from the second review, and the botany spiral in game",
+   ""
+  ],
+  "8ef2a6f": [
+   "Backoff by repeat round, not by session",
+   ""
+  ],
+  "6bb5e07": [
+   "Repeat counter resets every three sessions",
+   ""
+  ],
+  "1b8e74c": [
+   "Night elf voices for the new lines",
+   ""
+  ],
+  "67b6129": [
+   "1.2.0: twice the lines, botany as you gather, less repetition",
+   ""
+  ],
+  "f7ffa75": [
+   "README as a front page for 1.2.0; character names blurred in the screenshots",
+   ""
+  ],
+  "cb40033": [
+   "Screenshots: own character name back; only other players' nameplates blurred",
+   ""
+  ],
+  "0c3a458": [
+   "moonwell_ring.jpg exactly as on 10 Nov: the green tags are NPCs; players were already blurred",
+   ""
+  ],
+  "2f79abb": [
+   "Self-heals no longer count as kindness: match Forever's full names by first word",
+   ""
+  ],
+  "868d46d": [
+   "Repeat counter: rolling three-session window; meld music restore runs again",
+   ""
+  ],
+  "3cd2cc7": [
+   "Drop a personal name from two code comments",
+   ""
+  ],
+  "31e400d": [
+   "Mageroyal said as 'Mage royal', as in the game",
+   ""
+  ],
+  "cd9ce61": [
+   "Skinning lines need your own Skinning cast just before the loot",
+   ""
+  ],
+  "572c346": [
+   "Pick lines by lifetime count, not the three-login window",
+   ""
+  ],
+  "5daebc8": [
+   "Shando 1.2.1: five fixes, in patch notes",
+   ""
+  ],
+  "b113619": [
+   "README: Herbalore is retired; remove it so Shan'do's herb voices speak",
+   ""
+  ],
+  "362b139": [
+   "The acorn: a third meditation beneath an old oak; meditations end with their own script",
+   ""
+  ],
+  "b0198a0": [
+   "The acorn: its 28 lines in the night elf voice",
+   ""
+  ],
+  "2bc3281": [
+   "Botany lines rest three days once said",
+   ""
+  ],
+  "d01e46f": [
+   "WIP: botany on a Linnaean tree",
+   ""
+  ],
+  "ea6b946": [
+   "Botany: Luke's 290 kept lines on the Linnaean tree; smoke test checks the tree, not the old flat groups",
+   ""
+  ],
+  "7cfff3a": [
+   "Botany: six lines say veins or strands, not pipes (Luke: not elegant enough)",
+   ""
+  ],
+  "2216bb1": [
+   "Botany: the 290 new lines in the night elf voice",
+   ""
+  ],
+  "a9bbab4": [
+   "Merge remote-tracking branch 'origin/dream-wreath'",
+   ""
+  ],
+  "3990dcb": [
+   "Changelog 1.3.0; README: botany on the Linnaean tree, The acorn's Homeland wreath",
+   ""
+  ],
+  "57f10a1": [
+   "Botany tests are scripts like the other smoke tests: named smoke_, so the release runs them with lupa, not pytest",
+   ""
+  ],
+  "9fdeff1": [
+   "Shando 1.3.0",
+   ""
+  ],
+  "eb52947": [
+   "The ember: a fourth meditation by a small autumn fire, with Homeland's fire poppy wreath",
+   ""
+  ],
+  "7ef02b8": [
+   "The ember: its 26 lines in the night elf voice",
+   ""
+  ],
+  "16b62bc": [
+   "Changelog 1.4.0",
+   ""
+  ],
+  "e6a6f1c": [
+   "Shando 1.4.0",
+   ""
+  ],
+  "2fd43ee": [
+   "README: the meditation wreaths, The acorn and The ember, side by side",
+   ""
+  ],
+  "4972056": [
+   "Dream wreath handover: meditations back to back fade out, then in; tests for both orders",
+   ""
+  ],
+  "69de6ca": [
+   "A /reload carries what she said: no late-night word after every reload",
+   ""
+  ],
+  "e3d7132": [
+   "Changelog and release setup for the next patch release",
+   ""
+  ],
+  "f01321c": [
+   "Shando 1.4.1",
+   ""
+  ],
+  "0d4c262": [
+   "/shando stats",
+   "A panel of the lines she has said against all she has, kind by kind.",
+   "mind"
+  ],
+  "17de554": [
+   "Kindness only for players",
+   "A heal or buff on an NPC no longer counts.",
+   "mind"
+  ],
+  "c7e8b20": [
+   "No line twice in a login",
+   "A herb's own lines rest three days; then she climbs its lineage one group at a time.",
+   "herbs"
+  ],
+  "9c4d872": [
+   "The Ancestor arrives",
+   "An orc hears an orc ancestor spirit: a first 92 lines in 13 kinds, with research and a roadmap.",
+   "voice"
+  ],
+  "5c84ab0": [
+   "His voice",
+   "Every line read in one chosen voice, in a short, dark room like a fire in a canyon.",
+   "tools"
+  ],
+  "928aeb5": [
+   "Rules for his lines",
+   "From review: no quip endings, concrete not vague.",
+   "voice"
+  ],
+  "1afc15f": [
+   "70 lines kept",
+   "The rest held back for rewriting.",
+   "voice"
+  ],
+  "f9303a3": [
+   "70 lines voiced",
+   "The MP3s for every kept line.",
+   "voice"
+  ],
+  "3bdf228": [
+   "Drifting moments",
+   "A leaf lets go, a petal drifts down, sparks rise, then fade within seconds; petals or embers at the inn.",
+   "world"
+  ],
+  "ee92154": [
+   "The Way Home",
+   "A pilgrimage for night elves back to Teldrassil, with three letters and Elune's own voice.",
+   "home"
+  ],
+  "98187e4": [
+   "A front page for 1.5.0",
+   "The flower and the glade as animations, Elune's and the Ancestor's voices to hear, new pictures.",
+   "tools"
+  ],
+  "a5adf01": [
+   "A stray frame taken out",
+   "",
+   "tools"
+  ]
+ }
+}

@@ -1,5 +1,5 @@
 -- The Way Home: the pilgrimage's words. Written by make_shando_text.py from the reviewed text
--- (D:\Organiser\wow_addons\the_way_home\review); edit there and regenerate. DRAFT marks a public variant
+-- (the review folder, kept outside the repo); edit there and regenerate. DRAFT marks a public variant
 -- waiting for Luke's review. %NAME% is the player's name, %MOON% tonight's real moon.
 local _, ns = ...
 local T = {}

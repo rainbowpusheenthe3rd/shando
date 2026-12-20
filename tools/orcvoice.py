@@ -5,7 +5,7 @@ warrior elder speaking as an ancestor spirit), kept as D:\voice_chat\wow_spirit\
 with that clip as reference at the same guidance and seed, so they share one voice. Two steps, two venvs, as Shan'do's
 (tools/elfvoice.py in the spirit studio):
 
-  1. D:\Organiser\voice_assistant\.venv-voxcpm\Scripts\python.exe tools/orcvoice.py          -> wavs in ...\orc\Shando\
+  1. <VoxCPM venv>\Scripts\python.exe tools/orcvoice.py                                    -> wavs in ...\orc\Shando\
   2. D:\voice_chat\.venv\Scripts\python.exe tools/orcvoice.py --mp3                           -> sounds/<key>.mp3
 
 Step 1 skips a line whose wav exists with a .txt sidecar matching its text, so edited lines are re-recorded (the old
